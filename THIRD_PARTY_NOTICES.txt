@@ -1,0 +1,3 @@
+VEILGATE ispolzuet / uses:
+
+Three.js - MIT License, tekst: lib/three/LICENSE

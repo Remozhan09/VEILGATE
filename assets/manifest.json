@@ -1,0 +1,13 @@
+{
+  "models": {
+    "player": null,
+    "enemy_swordsman": null,
+    "enemy_brute": null,
+    "enemy_guard": null
+  },
+  "textures": {
+    "floor": null,
+    "wall": null,
+    "pillar": null
+  }
+}
