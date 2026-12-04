@@ -3,7 +3,12 @@
     "player": null,
     "enemy_swordsman": null,
     "enemy_brute": null,
-    "enemy_guard": null
+    "enemy_guard": null,
+
+    "item_sword_kairen": { "file": "models/kairen_sword.glb" },
+    "item_helm_rusty": { "file": "models/rusty_helmet.glb" },
+    "item_bow_bone": { "file": "models/bone_bow.glb" },
+    "item_quiver": { "file": "models/bone_quiver.glb" }
   },
   "textures": {
     "floor": null,
