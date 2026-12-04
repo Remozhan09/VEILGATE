@@ -1,0 +1,16 @@
+{
+  "note": "Оптимизированные 3D-модели VEILGATE (обработаны из assets/models_src/). Единый рисованный материал без PBR/металлика, золотые трещины Пепельного Солнца вынесены в эмиссию (свечение), тонкий тёмный контур (инверт-халл). Y-up, метры, pivot как указано. Привязка к игре — отдельный шаг.",
+  "models": {
+    "kairen_body":    {"file": "kairen_body.glb",    "item": null,            "faction": "ashsun",   "height_m": 1.8,  "pivot": "ноги (низ)",        "emissive": false, "note": "T-поза; без скелета — риг через Mixamo (assets/export/kairen_body_for_mixamo.fbx)"},
+    "rusty_helmet":   {"file": "rusty_helmet.glb",   "item": "helm_rusty",    "faction": null,       "height_m": 0.26, "pivot": "низ (шея)",        "emissive": false},
+    "sun_breastplate":{"file": "sun_breastplate.glb","item": "chest_sun",     "faction": "ashsun",   "height_m": 0.62, "pivot": "центр",            "emissive": true},
+    "sun_pauldron":   {"file": "sun_pauldron.glb",   "item": "pauldron_sun",  "faction": "ashsun",   "height_m": 0.28, "pivot": "верх (плечо)",     "emissive": true},
+    "sun_bracer":     {"file": "sun_bracer.glb",     "item": "bracer_sun",    "faction": "ashsun",   "height_m": 0.30, "pivot": "центр",            "emissive": true},
+    "sun_greaves":    {"file": "sun_greaves.glb",    "item": "greaves_sun",   "faction": "ashsun",   "height_m": 0.44, "pivot": "верх (колено)",    "emissive": true},
+    "sun_boot":       {"file": "sun_boot.glb",       "item": null,            "faction": "ashsun",   "height_m": 0.30, "pivot": "низ (подошва)",    "emissive": true, "note": "сабатон; слот поножей/ботинка"},
+    "kairen_sword":   {"file": "kairen_sword.glb",   "item": "sword_kairen",  "faction": "ashsun",   "height_m": 1.1,  "pivot": "низ (хват)",       "emissive": true},
+    "bone_bow":       {"file": "bone_bow.glb",       "item": "bow_bone",      "faction": null,       "height_m": 1.3,  "pivot": "центр (хват)",     "emissive": false},
+    "bone_quiver":    {"file": "bone_quiver.glb",    "item": "quiver",        "faction": null,       "height_m": 0.55, "pivot": "центр",            "emissive": false},
+    "potion_health":  {"file": "potion_health.glb",  "item": "potion_heal",   "faction": null,       "height_m": 0.20, "pivot": "низ",              "emissive": false}
+  }
+}
